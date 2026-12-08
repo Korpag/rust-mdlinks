@@ -1,0 +1,9 @@
+[package]
+name = "mdlinks"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+pulldown-cmark = "0.12"
+percent-encoding = "2"
+walkdir = "2"
